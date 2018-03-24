@@ -160,4 +160,4 @@ webpack-demo
 
 到这里我们大概知道了如何开始使用 `webpack` 以及一个最基本的配置. 后面的 `asset` 会基于这个例子中的东西, 所以我把项目结构改了一下, 把这些放在 `asset` 目录中, 之后的每一个例子我都会创建一个新的文件夹来放置.
 
-下一篇 [资源管理](https://github.com/Caraws/webpack-demo/tree/master/asset)
+代码位置: [getting-started](https://github.com/Caraws/webpack-demo/tree/master)
